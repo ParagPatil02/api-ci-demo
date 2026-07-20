@@ -1,0 +1,16 @@
+api-ci-demo/
+│
+├── tests/
+│   └── test_api.py
+│
+├── requirements.txt
+│
+├── .github/
+│   └── workflows/
+│       └── api-test.yml
+│
+└── README.md
+
+python3 -m venv .venv
+
+source .venv/bin/activate
